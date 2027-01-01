@@ -15,7 +15,7 @@
 
 ## 下载与使用
 
-在 [Releases](https://github.com/Leo-chi/mind-map/releases) 下载 ZIP，解压后将「思维导图.app」移入「应用程序」。适用于 Apple 芯片 Mac，需 macOS 13 或更高版本。本构建使用临时签名，未经 Apple 公证。
+在 [Releases](https://github.com/Leo-chi/mind-map/releases) 下载 DMG 或 ZIP。打开 DMG 或解压 ZIP 后，将「思维导图.app」移入「应用程序」。适用于 Apple 芯片 Mac，需 macOS 13 或更高版本。本构建使用临时签名，未经 Apple 公证。
 
 ## 项目来源
 
@@ -40,7 +40,7 @@ We turned a general-purpose drawing application into an independent project dedi
 
 ## Download and use
 
-Download the ZIP from [Releases](https://github.com/Leo-chi/mind-map/releases), unzip it and move `思维导图.app` to Applications. Requires a Mac with Apple silicon running macOS 13 or later. This build uses an ad hoc signature and has not been notarized by Apple.
+Download a DMG or ZIP from [Releases](https://github.com/Leo-chi/mind-map/releases). Open the DMG or extract the ZIP, then move `思维导图.app` to Applications. Requires a Mac with Apple silicon running macOS 13 or later. This build uses an ad hoc signature and has not been notarized by Apple.
 
 ## Project origins
 
