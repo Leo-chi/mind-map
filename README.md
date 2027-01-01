@@ -4,7 +4,7 @@
 
 我们把一套通用绘图软件改造成了专门梳理思路的独立项目。首页用缩略图找回文件，画布把常用操作放到节点和连线旁边。写下一层、插入分支、调整顺序时，都可以直接在图上完成。
 
-在我的个人工作流中，思维导图功能将并入现有的资料包 App，日常会在资料包内使用。项目地址见 [资料包 · Resource Pack](https://github.com/Leo-chi/resource-pack)。
+在我自己的使用场景中，我将不再把「思维导图」作为独立 App 使用，而是把它集成到我现有的「资料包」App 中。[资料包 · Resource Pack 的 GitHub 仓库](https://github.com/Leo-chi/resource-pack)
 
 
 ## 主要功能
@@ -32,7 +32,7 @@
 
 We turned a general-purpose drawing application into an independent project dedicated to organizing ideas. Thumbnails on the home screen help you find files, and the canvas puts common controls beside nodes and connectors. Add a level, insert a branch or change the order directly on the map.
 
-In my personal workflow, I’m moving mind mapping into my existing Resource Pack app, where I’ll use it day to day. See [资料包 · Resource Pack](https://github.com/Leo-chi/resource-pack).
+For my own use, I’ll stop using Mind Map as a standalone app and integrate it into my existing Resource Pack app. [Resource Pack on GitHub](https://github.com/Leo-chi/resource-pack)
 
 
 ## Key features
