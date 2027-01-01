@@ -4,13 +4,16 @@
 
 我们把一套通用绘图软件改造成了专门梳理思路的独立项目。首页用缩略图找回文件，画布把常用操作放到节点和连线旁边。写下一层、插入分支、调整顺序时，都可以直接在图上完成。
 
+在我的个人工作流中，思维导图功能将并入现有的资料包 App，日常会在资料包内使用。项目地址见 [资料包 · Resource Pack](https://github.com/Leo-chi/resource-pack)。
+
+
 ## 主要功能
 
 - **四向续写**　从文字节点的上、下、左、右任一空闲方向点箭头，自动连出一个空白文字框，沿用原文字的字号。
 - **在连线上加分支**　选中向右的连线，直接向上或向下插入分支，已有内容随之让出空间。
 - **整支移动与排版**　拖动一条分支，下面的子节点一起移动。删改后双击横线，可以重新整理分支间距。
 - **局部文字排版**　选中几个字即可改字号。格式刷支持单次和连续使用，按 Esc 退出。
-- **本地保存与导出**　保留可继续编辑的 `.drawio` 文件，支持自动保存和导出 PNG。
+- **本地保存与导出**　保留可继续编辑的 `.drawio` 文件，支持自动保存及导出 PNG 和 PDF。
 - **首页预览**　通过缩略图辨认导图。预览在后台生成，Dock 里只保留主窗口的应用图标。
 
 ## 下载与使用
@@ -29,13 +32,16 @@
 
 We turned a general-purpose drawing application into an independent project dedicated to organizing ideas. Thumbnails on the home screen help you find files, and the canvas puts common controls beside nodes and connectors. Add a level, insert a branch or change the order directly on the map.
 
+In my personal workflow, I’m moving mind mapping into my existing Resource Pack app, where I’ll use it day to day. See [资料包 · Resource Pack](https://github.com/Leo-chi/resource-pack).
+
+
 ## Key features
 
 - **Expand in four directions** — Click an arrow on any free side of a text node, above, below, left or right. A connected blank text box appears with the same font size.
 - **Add branches to a connector** — Select a rightward connector and insert a branch above or below it. Existing content shifts to make room.
 - **Move and arrange whole branches** — Drag a branch to move its child nodes with it. After editing or deleting nodes, double-click a horizontal line to reset branch spacing.
 - **Format selected text** — Select a few characters to change their font size. Use the format painter once or repeatedly, and press Esc to exit.
-- **Save locally and export** — Keep editable `.drawio` files, save automatically and export to PNG.
+- **Save locally and export** — Keep editable `.drawio` files, save automatically and export to PNG and PDF.
 - **Preview maps on the home screen** — Identify maps by their thumbnails. Previews are generated in the background, so only the main app icon appears in the Dock.
 
 ## Download and use
